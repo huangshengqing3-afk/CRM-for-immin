@@ -1,11 +1,20 @@
+# CRM-for-immin
 
-  # Plethora B2B Project Management Platform
+Plethora B2B Project Management Platform front-end prototype.
 
-  This is a code bundle for Plethora B2B Project Management Platform. The original project is available at https://www.figma.com/design/kxIyuikDvuMept9EgM7O5c/Plethora-B2B-Project-Management-Platform.
+The original design bundle references:
+https://www.figma.com/design/kxIyuikDvuMept9EgM7O5c/Plethora-B2B-Project-Management-Platform
 
-  ## Running the code
+## Running the code
 
-  Run `npm i` to install the dependencies.
+Install dependencies:
 
-  Run `npm run dev` to start the development server.
-  
+```bash
+npm i
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
